@@ -1,0 +1,8 @@
+trip_id,started_at,station,duration_min,fare_usd
+t1,2026-12-01T08:05:00,Downtown Berkeley,12,3.50
+t2,2026-12-01T08:20:00,  ashby ,25,5.00
+t3,2026-12-01T09:00:00,Rockridge,,4.25
+t4,2026-12-01T09:30:00,Downtown Berkeley,-3,3.50
+t1,2026-12-01T08:05:00,Downtown Berkeley,12,3.50
+t5,2026-12-01T10:10:00,Rockridge,40,not_a_number
+t6,2026-12-01T11:45:00,MacArthur,18,4.00
